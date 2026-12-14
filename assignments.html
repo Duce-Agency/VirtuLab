@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtuLab | Assignments</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand-wrap brand-link" href="index.html">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">VirtuLab</div>
+          <div class="brand-tag">Class activities</div>
+        </div>
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="student-dashboard.html">Student</a>
+        <a href="teacher-dashboard.html">Teacher</a>
+        <a href="assignments.html" aria-current="page">Assignments</a>
+        <a href="experiments.html">Experiments</a>
+      </nav>
+      <a href="assignment-editor.html" class="primary-btn nav-link">New assignment</a>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-hero panel compact assignment-page-hero">
+        <div>
+          <p class="eyebrow">Assignments</p>
+          <h1>Practical work for your class</h1>
+          <p>Track assigned experiments, due dates, and student submissions.</p>
+        </div>
+        <a href="assignment-editor.html" class="primary-btn">Create assignment</a>
+      </section>
+
+      <section class="filter-row">
+        <button class="chip-btn active">All assignments</button>
+        <button class="chip-btn">In progress</button>
+        <button class="chip-btn">Submitted</button>
+        <button class="chip-btn">Reviewed</button>
+      </section>
+
+      <section class="panel assignment-table-panel">
+        <div class="assignment-table-header">
+          <div><strong>Form 4 Science</strong><span>Term 3 · 4 assignments</span></div>
+          <span class="muted-copy">Updated 13 November</span>
+        </div>
+        <div class="assignment-table">
+          <div class="assignment-table-row table-labels">
+            <span>Experiment</span><span>Mode</span><span>Due date</span><span>Progress</span><span>Status</span>
+          </div>
+          <div class="assignment-table-row">
+            <div class="table-experiment"><span class="table-subject chemistry-bg">C</span><div><strong>Acid-base titration</strong><small>Chemistry · O-Level</small></div></div>
+            <span>Practical</span><span>18 Nov 2026</span><span>18 / 32 submitted</span><span class="status-chip due-chip">Active</span>
+          </div>
+          <div class="assignment-table-row">
+            <div class="table-experiment"><span class="table-subject physics-bg">P</span><div><strong>Resistance in series circuits</strong><small>Physics · O-Level</small></div></div>
+            <span>Exam practice</span><span>22 Nov 2026</span><span>8 / 32 submitted</span><span class="status-chip">Active</span>
+          </div>
+          <div class="assignment-table-row">
+            <div class="table-experiment"><span class="table-subject biology-bg">B</span><div><strong>Microscope cell observation</strong><small>Biology · O-Level</small></div></div>
+            <span>Guided demo</span><span>27 Nov 2026</span><span>0 / 32 submitted</span><span class="status-chip">Scheduled</span>
+          </div>
+          <div class="assignment-table-row">
+            <div class="table-experiment"><span class="table-subject chemistry-bg">C</span><div><strong>Separating mixtures</strong><small>Chemistry · O-Level</small></div></div>
+            <span>Practical</span><span>10 Nov 2026</span><span>32 / 32 submitted</span><span class="status-chip complete-chip">Complete</span>
+          </div>
+        </div>
+      </section>
+
+      <p class="design-note">Screen concept: assignment records and progress are illustrative; no class data is connected yet.</p>
+    </main>
+  </body>
+</html>

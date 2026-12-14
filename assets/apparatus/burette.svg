@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 520" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="31" y1="0" x2="84" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D5F5EF" stop-opacity=".18"/>
+      <stop offset=".2" stop-color="#EEFFFC" stop-opacity=".68"/>
+      <stop offset=".5" stop-color="#A7E6DE" stop-opacity=".28"/>
+      <stop offset=".82" stop-color="#F4FFFD" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#B9E6E0" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="43" y1="55" x2="76" y2="55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70C7C4" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#B6F1E9" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#57AFAE" stop-opacity=".75"/>
+    </linearGradient>
+    <pattern id="graduations" width="120" height="35.9" patternUnits="userSpaceOnUse">
+      <path d="M45 .5h17M45 7.68h9M45 14.86h9M45 22.04h9M45 29.22h9" stroke="#E8F8F4" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <path d="M39 14c0-4 4-7 9-7h24c5 0 9 3 9 7v424l-14 40-7 27-7-27-14-40V14Z" fill="url(#glass)" stroke="#C9F0E9" stroke-width="3"/>
+  <path d="M43 69h34v357H43z" fill="url(#liquid)" fill-opacity=".5"/>
+  <path d="M39 14c0-4 4-7 9-7h24c5 0 9 3 9 7v14H39V14Z" fill="#E8F7F2" fill-opacity=".72" stroke="#C9F0E9" stroke-width="3"/>
+  <path d="M45 42v382M73 40v383" stroke="#F5FFFD" stroke-opacity=".72" stroke-width="3"/>
+  <rect x="43" y="67" width="25" height="359" fill="url(#graduations)"/>
+  <path d="M34 437h58" stroke="#D5E4E2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M43 437h40" stroke="#7D9291" stroke-width="3" stroke-linecap="round"/>
+  <path d="M59 437v19m0 0H43m16 0h18" stroke="#B7D7D3" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="59" cy="456" r="6" fill="#728783" stroke="#E2F3F0" stroke-width="2"/>
+  <path d="M59 462v34" stroke="#C9F0E9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M56 498c0 4 6 4 6 0" stroke="#B9E9E2" stroke-width="3"/>
+  <text x="79" y="72" fill="#E8F8F4" font-family="Arial,sans-serif" font-size="11">0</text>
+  <text x="79" y="144" fill="#E8F8F4" font-family="Arial,sans-serif" font-size="11">10</text>
+  <text x="79" y="216" fill="#E8F8F4" font-family="Arial,sans-serif" font-size="11">20</text>
+  <text x="79" y="288" fill="#E8F8F4" font-family="Arial,sans-serif" font-size="11">30</text>
+  <text x="79" y="360" fill="#E8F8F4" font-family="Arial,sans-serif" font-size="11">40</text>
+  <text x="79" y="425" fill="#E8F8F4" font-family="Arial,sans-serif" font-size="11">50</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="47" y1="28" x2="196" y2="205" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFFFA" stop-opacity=".58"/>
+      <stop offset=".28" stop-color="#C8F5EC" stop-opacity=".18"/>
+      <stop offset=".62" stop-color="#F2FFFC" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#A6DED6" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="67" y1="143" x2="182" y2="199" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#82C8E6" stop-opacity=".52"/>
+      <stop offset=".5" stop-color="#B8E8F2" stop-opacity=".64"/>
+      <stop offset="1" stop-color="#6BB5D4" stop-opacity=".48"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="121" cy="204" rx="75" ry="10" fill="#06151A" fill-opacity=".22"/>
+  <path d="M56 27h130l-7 150c-1 17-11 27-28 27H91c-17 0-27-10-28-27L56 27Z" fill="url(#glass)" stroke="#D5F6F0" stroke-width="4"/>
+  <path d="M67 143h108l-2 34c-1 13-8 20-21 20H91c-13 0-20-7-21-20l-3-34Z" fill="url(#liquid)"/>
+  <path d="M56 27h130" stroke="#E8F8F4" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 38l7 135c1 10 5 17 12 20M177 38l-5 136" stroke="#F6FFFD" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+  <path d="M72 71h19m-19 22h12m-12 22h19m-19 22h12m-12 22h19m-19 22h12" stroke="#E7F7F4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M68 142c28 4 78 4 106 0" stroke="#EAFBF7" stroke-opacity=".8" stroke-width="3"/>
+  <text x="96" y="67" fill="#D9F3EE" font-family="Arial,sans-serif" font-size="13">250 ml</text>
+</svg>

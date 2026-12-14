@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="53" y1="47" x2="234" y2="218" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFFFA" stop-opacity=".5"/>
+      <stop offset=".22" stop-color="#C8F5EC" stop-opacity=".14"/>
+      <stop offset=".53" stop-color="#F2FFFC" stop-opacity=".44"/>
+      <stop offset=".78" stop-color="#A6DED6" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#E8FFF9" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="solution" x1="94" y1="175" x2="195" y2="226" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4A4D3" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#F6C7E9" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#C47FB4" stop-opacity=".44"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="140" cy="221" rx="96" ry="13" fill="#06151A" fill-opacity=".25"/>
+  <path d="M113 20h54v60l61 111c9 16-2 36-20 36H72c-18 0-29-20-20-36l61-111V20Z" fill="url(#glass)" stroke="#D5F6F0" stroke-width="4"/>
+  <path d="M74 174h132l22 17c7 13-2 28-17 28H69c-15 0-24-15-17-28l22-17Z" fill="url(#solution)"/>
+  <path d="M113 20h54v60l61 111" stroke="#F5FFFD" stroke-opacity=".76" stroke-width="4"/>
+  <path d="M119 28h10v45l-62 116c-4 8-3 15 1 19" stroke="#fff" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
+  <path d="M109 20h62M111 10h58v13h-58z" fill="#DDF6F0" fill-opacity=".42" stroke="#D5F6F0" stroke-width="3"/>
+  <path d="M78 171c34 7 90 8 124 0" stroke="#F7E5F2" stroke-width="3" stroke-opacity=".8"/>
+  <path d="M92 202h96" stroke="#fff" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+</svg>

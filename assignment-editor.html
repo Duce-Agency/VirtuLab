@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtuLab | Assignment Setup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand-wrap brand-link" href="index.html">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">VirtuLab</div>
+          <div class="brand-tag">Teacher workspace</div>
+        </div>
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="teacher-dashboard.html">Overview</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="experiments.html">Experiments</a>
+      </nav>
+      <a href="teacher-dashboard.html" class="ghost-btn nav-link">Cancel</a>
+    </header>
+
+    <main class="page-shell assignment-setup-page">
+      <section class="page-hero panel compact">
+        <p class="eyebrow">Teacher tools</p>
+        <h1>Set up an assignment</h1>
+        <p>Choose an experiment and set the learning conditions for your class.</p>
+      </section>
+
+      <div class="setup-layout">
+        <section class="panel setup-form-panel">
+          <div class="setup-section">
+            <span class="setup-step">1</span>
+            <div class="setup-fields">
+              <h2>Choose an experiment</h2>
+              <label class="form-label">Experiment
+                <select>
+                  <option>Acid-base titration</option>
+                  <option>Resistance in series circuits</option>
+                  <option>Microscope cell observation</option>
+                </select>
+              </label>
+              <div class="selected-experiment-summary">
+                <span class="mini-tag chemistry-bg">Chemistry · O-Level</span>
+                <p>Determine the concentration of an acid using a standard solution and indicator.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="setup-section">
+            <span class="setup-step">2</span>
+            <div class="setup-fields">
+              <h2>Assign to a class</h2>
+              <label class="form-label">Class
+                <select><option>Form 4 Science</option><option>Form 3 Science</option></select>
+              </label>
+              <div class="form-two-column">
+                <label class="form-label">Available from<input type="date" value="2026-11-13" /></label>
+                <label class="form-label">Due date<input type="date" value="2026-11-18" /></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="setup-section">
+            <span class="setup-step">3</span>
+            <div class="setup-fields">
+              <h2>Learning conditions</h2>
+              <fieldset class="mode-options">
+                <legend>Activity mode</legend>
+                <label><input type="radio" name="activity-mode" checked /> Guided practical</label>
+                <label><input type="radio" name="activity-mode" /> Exam practice</label>
+              </fieldset>
+              <div class="form-two-column">
+                <label class="form-label">Time limit
+                  <select><option>No time limit</option><option>30 minutes</option><option>45 minutes</option></select>
+                </label>
+                <label class="form-label">Attempts
+                  <select><option>Unlimited</option><option>1 attempt</option><option>2 attempts</option></select>
+                </label>
+              </div>
+              <fieldset class="settings-options">
+                <legend>Support options</legend>
+                <label><input type="checkbox" checked /> Allow contextual hints</label>
+                <label><input type="checkbox" checked /> Show feedback after submission</label>
+                <label><input type="checkbox" /> Require teacher review</label>
+              </fieldset>
+            </div>
+          </div>
+
+          <div class="setup-footer">
+            <a href="assignments.html" class="ghost-btn">Cancel</a>
+            <button type="button" class="primary-btn">Review assignment</button>
+          </div>
+        </section>
+
+        <aside class="panel setup-summary">
+          <p class="eyebrow">Assignment preview</p>
+          <h2>Acid-base titration</h2>
+          <div class="summary-pair"><span>Class</span><strong>Form 4 Science</strong></div>
+          <div class="summary-pair"><span>Mode</span><strong>Guided practical</strong></div>
+          <div class="summary-pair"><span>Due</span><strong>18 Nov 2026</strong></div>
+          <div class="summary-pair"><span>Students</span><strong>32 learners</strong></div>
+          <div class="summary-divider"></div>
+          <p class="muted-copy">This is a design preview. Assignment creation and delivery are not connected yet.</p>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

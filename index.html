@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtuLab | Virtual Science Laboratory</title>
+    <meta
+      name="description"
+      content="VirtuLab is a virtual science laboratory for practical learning in chemistry, physics and biology."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">VirtuLab</div>
+          <div class="brand-tag">Virtual Science Laboratory</div>
+        </div>
+      </div>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#subjects">Subjects</a>
+        <a href="#modes">Modes</a>
+        <a href="#workspace">Workspace</a>
+        <a href="#assessment">Assessment</a>
+        <a href="student-dashboard.html">Student</a>
+        <a href="teacher-dashboard.html">Teacher</a>
+      </nav>
+      <button class="primary-btn">Explore demo</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Explore. Experiment. Discover.</p>
+          <h1>Practice science with a digital lab built for classroom learning.</h1>
+          <p class="lede">
+            VirtuLab helps students observe demonstrations, perform practical work,
+            record data, and receive structured feedback in a browser-based virtual
+            laboratory environment.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="startDemoBtn">Start demonstration</button>
+            <button class="secondary-btn" id="switchToPracticalBtn">Try practical mode</button>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>3</strong><span>Subjects</span></li>
+            <li><strong>12+</strong><span>Experiments</span></li>
+            <li><strong>AI</strong><span>Assessment feedback</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-panel panel" aria-label="Sample experiment preview">
+          <div class="panel-header">
+            <span class="status-dot"></span>
+            <span>Current experiment</span>
+            <span class="chip success">Active</span>
+          </div>
+          <h2>Acid-base titration</h2>
+          <div class="mini-graph" aria-hidden="true">
+            <span class="bar a"></span>
+            <span class="bar b"></span>
+            <span class="bar c"></span>
+            <span class="bar d"></span>
+            <span class="bar e"></span>
+            <span class="bar f"></span>
+          </div>
+          <div class="experiment-summary">
+            <div>
+              <label>Subject</label>
+              <strong>Chemistry</strong>
+            </div>
+            <div>
+              <label>Mode</label>
+              <strong>Demo</strong>
+            </div>
+            <div>
+              <label>Progress</label>
+              <strong>68%</strong>
+            </div>
+          </div>
+          <div class="progress-track" aria-label="progress">
+            <span id="progressFill"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="subjects" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Subjects</p>
+          <h2>Designed for practical science learning</h2>
+        </div>
+        <div class="card-grid subjects-grid">
+          <article class="subject-card accent-chem">
+            <div class="card-icon">⚗️</div>
+            <h3>Chemistry</h3>
+            <p>Reactions, titrations, qualitative analysis and lab technique.</p>
+          </article>
+          <article class="subject-card accent-physics">
+            <div class="card-icon">🔬</div>
+            <h3>Physics</h3>
+            <p>Measuring, circuits, optics, motion, thermal physics and waves.</p>
+          </article>
+          <article class="subject-card accent-bio">
+            <div class="card-icon">🧬</div>
+            <h3>Biology</h3>
+            <p>Microscopy, cells, ecological investigations and specimen analysis.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="modes" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Learning modes</p>
+          <h2>Two ways to learn the same experiment</h2>
+        </div>
+        <div class="card-grid modes-grid">
+          <article class="mode-card panel">
+            <div class="mode-header">
+              <span class="mode-badge demo">Demo</span>
+              <h3>Guided demonstration</h3>
+            </div>
+            <ul>
+              <li>Watch each step with explanations</li>
+              <li>Follow scientific reasoning in context</li>
+              <li>Replay and review technique</li>
+            </ul>
+          </article>
+          <article class="mode-card panel">
+            <div class="mode-header">
+              <span class="mode-badge practical">Practical</span>
+              <h3>Student-led experiment</h3>
+            </div>
+            <ul>
+              <li>Set up apparatus and materials</li>
+              <li>Record observations and readings</li>
+              <li>Receive rubric-based feedback</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="workspace" class="section-block workspace-block">
+        <div class="section-heading">
+          <p class="eyebrow">Virtual workspace</p>
+          <h2>Workbench and experiment controls</h2>
+        </div>
+
+        <div class="lab-shell panel">
+          <aside class="sidebar tools-panel">
+            <h3>Apparatus library</h3>
+            <div class="tool-list" id="toolList">
+              <button class="tool-item selected" data-tool="burette">Burette</button>
+              <button class="tool-item" data-tool="conical flask">Conical flask</button>
+              <button class="tool-item" data-tool="indicator">Indicator</button>
+              <button class="tool-item" data-tool="pipette">Pipette</button>
+              <button class="tool-item" data-tool="beaker">Beaker</button>
+            </div>
+
+            <h3>Materials</h3>
+            <div class="materials-list">
+              <span class="material-pill pink">Acid</span>
+              <span class="material-pill blue">Base</span>
+              <span class="material-pill yellow">Indicator</span>
+            </div>
+          </aside>
+
+          <div class="bench-panel">
+            <div class="bench-header">
+              <div>
+                <p class="eyebrow mini">Lab bench</p>
+                <h3>Acid-base titration</h3>
+              </div>
+              <div class="bench-actions">
+                <button class="ghost-btn" id="resetLabBtn">Reset</button>
+                <button class="primary-btn" id="nextStepBtn">Next step</button>
+              </div>
+            </div>
+
+            <div class="bench-area" id="benchArea" aria-live="polite">
+              <div class="piece burette" data-piece="burette">
+                <span class="piece-label">Burette</span>
+              </div>
+              <div class="piece conical-flask" data-piece="conical flask">
+                <span class="piece-label">Flask</span>
+              </div>
+              <div class="piece beaker" data-piece="beaker">
+                <span class="piece-label">Beaker</span>
+              </div>
+              <div class="piece indicator" data-piece="indicator">
+                <span class="piece-label">Indicator</span>
+              </div>
+              <div class="piece pipette" data-piece="pipette">
+                <span class="piece-label">Pipette</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="sidebar teaching-panel">
+            <div class="panel-header small-header">
+              <span class="status-dot alt"></span>
+              <span>Teaching panel</span>
+            </div>
+            <div id="teachingContent">
+              <h3 id="stepTitle">Step 1: Prepare the flask</h3>
+              <p id="stepBody">
+                Place the conical flask beneath the burette and add the analyte to a
+                known volume before titration begins.
+              </p>
+              <ul id="stepBullets">
+                <li>Use a clean, dry flask.</li>
+                <li>Record the initial burette reading.</li>
+                <li>Keep the apparatus stable.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="assessment" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Assessment</p>
+          <h2>Traceable marking and feedback</h2>
+        </div>
+
+        <div class="assessment-grid">
+          <div class="panel rubric-panel">
+            <h3>Marking criteria</h3>
+            <div class="criteria-list">
+              <div><span>Apparatus setup</span><strong>8/10</strong></div>
+              <div><span>Procedure sequence</span><strong>9/10</strong></div>
+              <div><span>Measurements</span><strong>7/10</strong></div>
+              <div><span>Conclusion</span><strong>6/10</strong></div>
+            </div>
+          </div>
+
+          <div class="panel feedback-panel">
+            <h3>AI feedback</h3>
+            <p>
+              Your endpoint was slightly early. Repeat the final drops more slowly and
+              watch the colour change across the whole flask instead of just the neck.
+            </p>
+            <button class="secondary-btn">Review feedback</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>VirtuLab concept prototype</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

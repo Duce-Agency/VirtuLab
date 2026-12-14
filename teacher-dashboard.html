@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtuLab | Teacher Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand-wrap brand-link" href="index.html">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">VirtuLab</div>
+          <div class="brand-tag">Teacher workspace</div>
+        </div>
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="teacher-dashboard.html" aria-current="page">Overview</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="experiments.html">Experiments</a>
+        <a href="assessment.html">Reports</a>
+      </nav>
+      <a href="assignment-editor.html" class="primary-btn nav-link">Create assignment</a>
+    </header>
+
+    <main class="page-shell dashboard-page">
+      <section class="dashboard-welcome">
+        <div>
+          <p class="eyebrow">Teacher dashboard</p>
+          <h1>Good afternoon, Ms. Moyo</h1>
+          <p>Here is an overview of your class practical work.</p>
+        </div>
+        <div class="student-course-tag">Form 4 Science · Term 3</div>
+      </section>
+
+      <section class="dashboard-stats teacher-stats" aria-label="Class overview">
+        <article class="panel stat-card">
+          <span class="stat-label">Students</span>
+          <strong>32</strong>
+          <span class="stat-foot">In this class</span>
+        </article>
+        <article class="panel stat-card">
+          <span class="stat-label">Active assignments</span>
+          <strong>4</strong>
+          <span class="stat-foot">Across 3 subjects</span>
+        </article>
+        <article class="panel stat-card">
+          <span class="stat-label">Submissions to review</span>
+          <strong>7</strong>
+          <span class="stat-foot">2 due for review today</span>
+        </article>
+        <article class="panel stat-card">
+          <span class="stat-label">Class average</span>
+          <strong>74%</strong>
+          <span class="stat-foot">Practical assessments</span>
+        </article>
+      </section>
+
+      <section class="dashboard-columns teacher-columns">
+        <div class="dashboard-main-column">
+          <article class="panel dashboard-panel">
+            <div class="panel-title-row">
+              <div>
+                <p class="eyebrow">Class activity</p>
+                <h2>Assignment progress</h2>
+              </div>
+              <a class="subtle-link" href="assignments.html">All assignments</a>
+            </div>
+            <div class="assignment-progress-list">
+              <div class="assignment-progress-item">
+                <div class="assignment-progress-heading">
+                  <div><strong>Acid-base titration</strong><span>Chemistry · Due 18 Nov</span></div>
+                  <strong>24 / 32</strong>
+                </div>
+                <div class="thin-track"><span style="width: 75%"></span></div>
+                <div class="assignment-legend"><span>18 submitted</span><span>6 in progress</span><span>8 not started</span></div>
+              </div>
+              <div class="assignment-progress-item">
+                <div class="assignment-progress-heading">
+                  <div><strong>Resistance in series circuits</strong><span>Physics · Due 22 Nov</span></div>
+                  <strong>12 / 32</strong>
+                </div>
+                <div class="thin-track"><span style="width: 38%"></span></div>
+                <div class="assignment-legend"><span>8 submitted</span><span>4 in progress</span><span>20 not started</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel dashboard-panel">
+            <div class="panel-title-row">
+              <div>
+                <p class="eyebrow">Needs attention</p>
+                <h2>Recent submissions</h2>
+              </div>
+              <a class="subtle-link" href="assessment.html">Review reports</a>
+            </div>
+            <div class="submission-row">
+              <div class="student-avatar">TN</div>
+              <div class="activity-info"><strong>Tendai Ncube</strong><span>Acid-base titration · Submitted 10 min ago</span></div>
+              <span class="status-chip due-chip">Review</span>
+            </div>
+            <div class="submission-row">
+              <div class="student-avatar violet-avatar">RM</div>
+              <div class="activity-info"><strong>Rudo Mupfumi</strong><span>Acid-base titration · Submitted 1 hour ago</span></div>
+              <span class="status-chip due-chip">Review</span>
+            </div>
+            <div class="submission-row">
+              <div class="student-avatar blue-avatar">PC</div>
+              <div class="activity-info"><strong>Peter Chuma</strong><span>Cell observation · Submitted yesterday</span></div>
+              <span class="status-chip">Reviewed</span>
+            </div>
+          </article>
+        </div>
+
+        <aside class="dashboard-side-column">
+          <article class="panel dashboard-panel">
+            <p class="eyebrow">Class strengths</p>
+            <h2>Practical skills</h2>
+            <div class="mastery-item">
+              <div><span>Apparatus setup</span><strong>81%</strong></div>
+              <div class="thin-track"><span style="width: 81%"></span></div>
+            </div>
+            <div class="mastery-item">
+              <div><span>Measurements</span><strong>69%</strong></div>
+              <div class="thin-track"><span style="width: 69%"></span></div>
+            </div>
+            <div class="mastery-item">
+              <div><span>Conclusions</span><strong>58%</strong></div>
+              <div class="thin-track"><span style="width: 58%"></span></div>
+            </div>
+          </article>
+
+          <article class="panel dashboard-panel">
+            <p class="eyebrow">Quick actions</p>
+            <div class="quick-actions">
+              <a href="assignment-editor.html" class="secondary-btn">Create assignment</a>
+              <a href="experiments.html" class="secondary-btn">Browse experiments</a>
+              <a href="assessment.html" class="secondary-btn">Open class reports</a>
+            </div>
+          </article>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

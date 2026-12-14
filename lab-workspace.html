@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtuLab | Apparatus Workbench</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">VirtuLab</div>
+          <div class="brand-tag">Virtual Science Laboratory</div>
+        </div>
+      </div>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="subjects.html">Subjects</a>
+        <a href="experiments.html">Experiments</a>
+        <a href="lab-workspace.html" aria-current="page">Apparatus lab</a>
+      </nav>
+      <span class="student-course-tag">Apparatus build · Phase 1</span>
+    </header>
+
+    <main class="page-shell workspace-page">
+      <section class="page-hero panel compact apparatus-intro">
+        <p class="eyebrow">The virtual laboratory</p>
+        <h1>Build the apparatus before the experiment</h1>
+        <p>
+          This workbench establishes the standard equipment set and its spatial
+          arrangement. Select an item to review its purpose and typical features, or
+          rotate the scene to inspect the setup from another angle. Dimensions are
+          representative and will be validated against instrument references.
+        </p>
+      </section>
+
+      <section class="lab-shell panel">
+        <aside class="sidebar tools-panel">
+          <div class="library-heading">
+            <p class="eyebrow mini">Chemistry equipment</p>
+            <h3>Apparatus library</h3>
+          </div>
+          <div class="apparatus-library">
+            <button type="button" class="library-item selected" data-apparatus="burette" aria-pressed="true">
+              <img src="assets/apparatus/burette.svg" alt="" />
+              <span><strong>Burette</strong><small>Graduated delivery</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="stand" aria-pressed="false">
+              <img src="assets/apparatus/retort-stand.svg" alt="" />
+              <span><strong>Retort stand</strong><small>Weighted support base</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="clamp" aria-pressed="false">
+              <img src="assets/apparatus/boss-head-clamp.svg" alt="" />
+              <span><strong>Boss head and clamp</strong><small>Secures glassware</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="flask" aria-pressed="false">
+              <img src="assets/apparatus/conical-flask.svg" alt="" />
+              <span><strong>Conical flask</strong><small>Reaction vessel</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="pipette" aria-pressed="false">
+              <img src="assets/apparatus/volumetric-pipette.svg" alt="" />
+              <span><strong>Volumetric pipette</strong><small>Fixed-volume transfer</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="pipette-filler" aria-pressed="false">
+              <img src="assets/apparatus/pipette-filler.svg" alt="" />
+              <span><strong>Pipette filler</strong><small>Controlled liquid intake</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="funnel" aria-pressed="false">
+              <img src="assets/apparatus/filter-funnel.svg" alt="" />
+              <span><strong>Filter funnel</strong><small>Guides liquid transfer</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="beaker" aria-pressed="false">
+              <img src="assets/apparatus/beaker.svg" alt="" />
+              <span><strong>Beaker</strong><small>General-purpose vessel</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="wash-bottle" aria-pressed="false">
+              <img src="assets/apparatus/wash-bottle.svg" alt="" />
+              <span><strong>Wash bottle</strong><small>Rinse with distilled water</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="reagent-bottle" aria-pressed="false">
+              <img src="assets/apparatus/reagent-bottle.svg" alt="" />
+              <span><strong>Reagent bottle</strong><small>Labelled solution storage</small></span>
+            </button>
+            <button type="button" class="library-item" data-apparatus="white-tile" aria-pressed="false">
+              <img src="assets/apparatus/white-tile.svg" alt="" />
+              <span><strong>White tile</strong><small>Endpoint contrast</small></span>
+            </button>
+          </div>
+        </aside>
+
+        <div class="bench-panel">
+          <div class="bench-header">
+            <div>
+              <p class="eyebrow mini">Equipment study</p>
+              <h3>Titration apparatus</h3>
+            </div>
+            <span class="scene-badge"><span></span> 3D apparatus viewer</span>
+          </div>
+
+          <div class="bench-area apparatus-scene" aria-label="Three-dimensional chemistry apparatus scene">
+            <canvas id="apparatusCanvas" tabindex="0" aria-label="Rotatable 3D view of chemistry apparatus including a burette, stand, glassware and pipette tools. Use arrow keys to rotate."></canvas>
+            <div class="apparatus-canvas-fallback" id="apparatusFallback">
+              <p>3D view is not available in this browser.</p>
+              <div class="fallback-apparatus">
+                <img src="assets/apparatus/retort-stand.svg" alt="Retort stand and clamp" />
+                <img src="assets/apparatus/burette.svg" alt="50 mL burette" />
+                <img src="assets/apparatus/conical-flask.svg" alt="Conical flask" />
+                <img src="assets/apparatus/filter-funnel.svg" alt="Filter funnel" />
+                <img src="assets/apparatus/pipette-filler.svg" alt="Three-valve pipette filler" />
+                <img src="assets/apparatus/beaker.svg" alt="Beaker" />
+              </div>
+            </div>
+            <div class="scene-controls">Drag to rotate <span>·</span> Scroll to zoom <span>·</span> Arrow keys to rotate</div>
+          </div>
+        </div>
+
+        <aside class="sidebar apparatus-detail-panel">
+          <div class="panel-header small-header">
+            <span class="status-dot"></span>
+            <span>Apparatus detail</span>
+          </div>
+          <p class="eyebrow mini" id="apparatusCategory">Volumetric apparatus</p>
+          <h3 id="apparatusTitle">Burette</h3>
+          <p class="muted-copy" id="apparatusDescription">
+            A graduated glass tube with a tap, used to deliver a measured,
+            variable volume of solution.
+          </p>
+          <dl class="apparatus-facts">
+            <div><dt>Capacity / form</dt><dd data-apparatus-fact>50 mL</dd></div>
+            <div><dt>Scale / use</dt><dd data-apparatus-fact>0.1 mL intervals</dd></div>
+            <div><dt>Parts</dt><dd data-apparatus-fact>Scale · tap · jet</dd></div>
+            <div><dt>Technique</dt><dd data-apparatus-fact>At eye level</dd></div>
+          </dl>
+          <p class="detail-caveat">
+            Common school-lab form shown. Exact capacity and graduations vary by instrument.
+          </p>
+        </aside>
+      </section>
+
+      <section class="apparatus-notes-grid">
+        <article class="panel apparatus-note">
+          <span class="note-index">01</span>
+          <div><h2>Support the burette</h2><p>Clamp the burette vertically and keep the tap accessible. The jet should sit above the receiving flask.</p></div>
+        </article>
+        <article class="panel apparatus-note">
+          <span class="note-index">02</span>
+          <div><h2>Read the scale</h2><p>Use the graduated marks and read the bottom of the meniscus at eye level to avoid parallax error.</p></div>
+        </article>
+        <article class="panel apparatus-note">
+          <span class="note-index">03</span>
+          <div><h2>Use a contrast surface</h2><p>A white tile below the flask makes a subtle indicator colour change easier to see.</p></div>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="apparatus-scene.js"></script>
+  </body>
+</html>

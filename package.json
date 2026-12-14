@@ -1,0 +1,9 @@
+{
+  "name": "virtulab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-based virtual science laboratory",
+  "dependencies": {
+    "three": "^0.180.0"
+  }
+}

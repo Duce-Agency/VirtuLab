@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtuLab | Student Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand-wrap brand-link" href="index.html">
+        <div class="brand-mark">V</div>
+        <div>
+          <div class="brand-name">VirtuLab</div>
+          <div class="brand-tag">Student workspace</div>
+        </div>
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="student-dashboard.html" aria-current="page">Dashboard</a>
+        <a href="subjects.html">Subjects</a>
+        <a href="experiments.html">Experiments</a>
+        <a href="assignments.html">Assignments</a>
+      </nav>
+      <a href="experiments.html" class="primary-btn nav-link">Find an experiment</a>
+    </header>
+
+    <main class="page-shell dashboard-page">
+      <section class="dashboard-welcome">
+        <div>
+          <p class="eyebrow">Student dashboard</p>
+          <h1>Good afternoon, Tendai</h1>
+          <p>Pick up where you left off or explore a new practical activity.</p>
+        </div>
+        <div class="student-course-tag">O-Level · Form 4</div>
+      </section>
+
+      <section class="dashboard-stats" aria-label="Learning overview">
+        <article class="panel stat-card">
+          <span class="stat-label">Experiments completed</span>
+          <strong>8</strong>
+          <span class="stat-foot">This term</span>
+        </article>
+        <article class="panel stat-card">
+          <span class="stat-label">Average practical score</span>
+          <strong>78%</strong>
+          <span class="stat-foot">Across 6 assessed attempts</span>
+        </article>
+        <article class="panel stat-card">
+          <span class="stat-label">Current streak</span>
+          <strong>4 days</strong>
+          <span class="stat-foot">Keep your momentum</span>
+        </article>
+      </section>
+
+      <section class="dashboard-columns">
+        <div class="dashboard-main-column">
+          <article class="panel dashboard-panel">
+            <div class="panel-title-row">
+              <div>
+                <p class="eyebrow">Continue learning</p>
+                <h2>Acid-base titration</h2>
+              </div>
+              <span class="mini-tag chemistry-bg">Chemistry</span>
+            </div>
+            <p class="muted-copy">Practical mode · Step 3 of 6</p>
+            <div class="progress-track dashboard-progress"><span></span></div>
+            <div class="dashboard-card-footer">
+              <span class="muted-copy">Last opened today</span>
+              <a href="lab-workspace.html" class="primary-btn small-btn">Resume activity</a>
+            </div>
+          </article>
+
+          <article class="panel dashboard-panel">
+            <div class="panel-title-row">
+              <div>
+                <p class="eyebrow">Assigned to you</p>
+                <h2>Upcoming activities</h2>
+              </div>
+              <a class="subtle-link" href="assignments.html">View all</a>
+            </div>
+            <div class="activity-row">
+              <div class="activity-mark physics-mark">P</div>
+              <div class="activity-info">
+                <strong>Investigating resistance in series</strong>
+                <span>Physics · Due 20 November</span>
+              </div>
+              <span class="status-chip due-chip">Due soon</span>
+            </div>
+            <div class="activity-row">
+              <div class="activity-mark biology-mark">B</div>
+              <div class="activity-info">
+                <strong>Observing cells under a microscope</strong>
+                <span>Biology · Due 27 November</span>
+              </div>
+              <span class="status-chip">Not started</span>
+            </div>
+          </article>
+
+          <article class="panel dashboard-panel">
+            <div class="panel-title-row">
+              <div>
+                <p class="eyebrow">Recent work</p>
+                <h2>Latest results</h2>
+              </div>
+              <a class="subtle-link" href="assessment.html">All reports</a>
+            </div>
+            <div class="results-list">
+              <div><span>Separating mixtures</span><strong>82% · 12 Nov</strong></div>
+              <div><span>Measuring acceleration</span><strong>74% · 08 Nov</strong></div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="dashboard-side-column">
+          <article class="panel dashboard-panel mastery-panel">
+            <p class="eyebrow">Topic progress</p>
+            <h2>Science skills</h2>
+            <div class="mastery-item">
+              <div><span>Measurements</span><strong>82%</strong></div>
+              <div class="thin-track"><span style="width: 82%"></span></div>
+            </div>
+            <div class="mastery-item">
+              <div><span>Recording results</span><strong>71%</strong></div>
+              <div class="thin-track"><span style="width: 71%"></span></div>
+            </div>
+            <div class="mastery-item">
+              <div><span>Conclusions</span><strong>64%</strong></div>
+              <div class="thin-track"><span style="width: 64%"></span></div>
+            </div>
+          </article>
+
+          <article class="panel dashboard-panel tip-panel">
+            <span class="tip-icon">✦</span>
+            <p class="eyebrow">Study suggestion</p>
+            <h2>Practise careful readings</h2>
+            <p class="muted-copy">
+              Review how to read a burette at eye level before your next titration attempt.
+            </p>
+            <a href="experiment-detail.html" class="secondary-btn small-btn">Review practical</a>
+          </article>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>
